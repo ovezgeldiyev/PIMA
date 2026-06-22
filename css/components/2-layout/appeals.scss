@@ -1,0 +1,225 @@
+@use "../1-main/mixin.scss" as *;
+@use "../1-main/variables.scss" as *;
+.appeals {
+  padding: 126px 0;
+  &.sm {
+    padding: 80px 0;
+  }
+  &.mid {
+    padding-top: 20px;
+  }
+  &__inner {
+    &-top {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      margin-bottom: 46px;
+      .link {
+        margin-bottom: 8px;
+      }
+    }
+    &-title {
+      flex: 1;
+      margin-right: 20px;
+    }
+    &-slider {
+      margin: 0 -12px;
+    }
+    .slick {
+      &-track {
+        display: flex !important;
+      }
+      &-slide {
+        height: unset !important;
+        margin: 0 12px;
+      }
+      &-list {
+        overflow: visible !important;
+      }
+    }
+  }
+  &Item {
+    background: rgba(33, 39, 41, 0.05);
+    border-radius: 28px;
+    padding: 10px 10px 26px 10px;
+    position: relative;
+    cursor: pointer;
+    display: flex !important;
+    flex-direction: column;
+    &:hover {
+      opacity: 1;
+      .appealsItem {
+        &__image {
+          img {
+            transform: scale(1.1);
+          }
+        }
+      }
+    }
+    &__image {
+      width: 100%;
+      position: relative;
+      padding-bottom: 70%;
+      border-radius: 24px;
+      overflow: hidden;
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        @include fullImage;
+        transition: 0.3s ease;
+      }
+    }
+    &__icon {
+      position: absolute;
+      top: 24px;
+      right: 24px;
+      width: 56px;
+      height: 56px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.5);
+      backdrop-filter: blur(4.5px);
+      border-radius: 50%;
+      img {
+        width: 100%;
+      }
+    }
+    &__content {
+      padding: 24px 20px;
+    }
+    &__foot {
+      margin: auto 0 0 0;
+      padding: 24px 20px 0;
+      position: relative;
+      &::before {
+        position: absolute;
+        top: 0;
+        left: 50%;
+        width: calc(100% - 40px);
+        content: "";
+        height: 1px;
+        background: #cecece;
+        transform: translateX(-50%);
+      }
+    }
+    &__link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-weight: 700;
+      color: $primary;
+      svg {
+        width: 20px;
+        height: 13px;
+      }
+    }
+    h6 {
+      margin-bottom: 8px;
+      font-weight: 700;
+    }
+    p {
+      font-weight: 300;
+    }
+  }
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  .appeals {
+    padding: 100px 0;
+    &__inner {
+      &-top {
+        margin-bottom: 40px;
+      }
+    }
+  }
+}
+// 1180px
+@include xlg-xxlg {
+  .appeals {
+    padding: 80px 0;
+    &__inner {
+      &-top {
+        margin-bottom: 30px;
+      }
+      &-slider {
+        margin: 0 -8px;
+      }
+      .slick {
+        &-slide {
+          margin: 0 8px;
+        }
+      }
+    }
+    &Item {
+      border-radius: 20px;
+      &__icon {
+        top: 20px;
+        right: 20px;
+        width: 44px;
+        height: 44px;
+      }
+      &__image {
+        border-radius: 18px;
+      }
+      &__content {
+        padding: 20px 10px;
+      }
+      &__foot {
+        padding: 20px 10px 0;
+        &::before {
+          width: calc(100% - 20px);
+        }
+      }
+    }
+  }
+}
+// 930px
+@include md-lg {
+  .appeals {
+    padding: 60px 0;
+    &.sm {
+      padding: 60px 0;
+    }
+  }
+}
+// 650px
+@include sm-md-extra {
+  .appeals {
+    &__inner {
+      &-slider {
+        width: 90%;
+      }
+    }
+  }
+}
+// 540px
+@include xsm-sm {
+  .appeals {
+    padding: 50px 0;
+    &.sm {
+      padding: 40px 0 50px;
+    }
+    &__inner {
+      position: relative;
+      padding-bottom: 50px;
+      &-title {
+        margin: 0;
+      }
+      &-top {
+        margin-bottom: 22px;
+      }
+      &-slider {
+        width: 97%;
+      }
+      .link {
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        margin: 0;
+      }
+    }
+  }
+}

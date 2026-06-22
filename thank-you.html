@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./images/favicon.ico" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/main.css" />
+    <title>Thank You</title>
+  </head>
+
+  <body>
+    <!-- header start
+    =========================================== -->
+    <header class="header" id="header">
+      <div class="headerTop">
+        <div class="auto__container">
+          <div class="headerTop__inner">
+            <div class="headerTop__inner-links">
+              <a href="mailto:pima@pimapalestine.org">
+                <svg>
+                  <use xlink:href="#mailIcon"></use>
+                </svg>
+                pima@pimapalestine.org
+              </a>
+              <a href="tel:03330116161">
+                <svg>
+                  <use xlink:href="#phoneIcon"></use>
+                </svg>
+                03330116161
+              </a>
+            </div>
+            <div class="headerTop__inner-social">
+              <a href="#">
+                <svg>
+                  <use xlink:href="#facebook"></use>
+                </svg>
+              </a>
+              <a href="#">
+                <svg>
+                  <use xlink:href="#instagram"></use>
+                </svg>
+              </a>
+              <a href="#">
+                <svg>
+                  <use xlink:href="#youtube"></use>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="auto__container">
+        <div class="header__inner">
+          <a href="index.html" class="header__inner-logo">
+            <img src="./images/logo.svg" alt="Logo" />
+          </a>
+          <nav class="nav" id="menu">
+            <div class="nav__inner">
+              <ul class="nav__inner-links">
+                <li>
+                  <a href="index.html"> Home </a>
+                </li>
+                <li>
+                  <a href="about.html"> About </a>
+                </li>
+                <li>
+                  <a href="projects.html"> Projects </a>
+                </li>
+                <li>
+                  <a href="news.html"> News </a>
+                </li>
+                <li>
+                  <a href="campaigns.html"> Campaigns </a>
+                </li>
+                <li>
+                  <a href="contact.html"> Contacts </a>
+                </li>
+              </ul>
+              <div class="nav__inner-buttons">
+                <a href="donate.html" class="button primary"> Donate Now </a>
+              </div>
+            </div>
+          </nav>
+          <div class="header__inner-buttons">
+            <div class="basketBtn" id="basketBtn">
+              <svg>
+                <use xlink:href="#cartIcon"></use>
+              </svg>
+            </div>
+            <a href="donate.html" class="button primary"> Donate Now </a>
+            <div class="burger" id="menuBtn">
+              <span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="basket" id="basket">
+      <div class="basket__inner">
+        <div class="basket__inner-head">
+          <div class="basket__inner-close" id="basketClose">
+            <span></span>
+          </div>
+          <h4>Donation Basket</h4>
+          <p>You have <b>1</b> item in your basket</p>
+        </div>
+        <div class="basket__inner-content">
+          <div class="basketItem">
+            <div class="basketItem__content">
+              <h6>Medicine for Gaza</h6>
+              <p>Type: Single Donation</p>
+            </div>
+            <div class="basketItem__main">
+              <div class="basketItem__action">
+                <button type="button">
+                  <svg>
+                    <use xlink:href="#editIcon"></use>
+                  </svg>
+                </button>
+                <button type="button" class="delete">
+                  <svg>
+                    <use xlink:href="#deleteIcon"></use>
+                  </svg>
+                </button>
+              </div>
+              <div class="basketItem__price">
+                <h6>$50</h6>
+              </div>
+            </div>
+          </div>
+          <div class="basketItem">
+            <div class="basketItem__content">
+              <h6>Baby Milk Supply Chain</h6>
+              <p>Type: Monthly Donation</p>
+            </div>
+            <div class="basketItem__main">
+              <div class="basketItem__action">
+                <button type="button">
+                  <svg>
+                    <use xlink:href="#editIcon"></use>
+                  </svg>
+                </button>
+                <button type="button" class="delete">
+                  <svg>
+                    <use xlink:href="#deleteIcon"></use>
+                  </svg>
+                </button>
+              </div>
+              <div class="basketItem__price">
+                <h6>$25</h6>
+              </div>
+            </div>
+          </div>
+          <div class="basketItem">
+            <div class="basketItem__content">
+              <h6>Child Wellness Clinics</h6>
+              <p>Type: Monthly Donation</p>
+            </div>
+            <div class="basketItem__main">
+              <div class="basketItem__action">
+                <button type="button">
+                  <svg>
+                    <use xlink:href="#editIcon"></use>
+                  </svg>
+                </button>
+                <button type="button" class="delete">
+                  <svg>
+                    <use xlink:href="#deleteIcon"></use>
+                  </svg>
+                </button>
+              </div>
+              <div class="basketItem__price">
+                <h6>$20</h6>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="basketMain">
+          <div class="basketItem">
+            <div class="basketItem__content">
+              <h6>Add $1 to Feed a Child</h6>
+              <p>Help feed children facing hunger.</p>
+            </div>
+            <div class="basketItem__main">
+              <div class="basketItem__price">
+                <h6>$1</h6>
+              </div>
+            </div>
+          </div>
+          <div class="basketMain__total">
+            <div class="basketMain__total-row">
+              <h6>Single Donation Total</h6>
+              <h6>$50</h6>
+            </div>
+            <div class="basketMain__total-row">
+              <h6>Monthly Donation Total</h6>
+              <h6>$45</h6>
+            </div>
+          </div>
+          <div class="basketMain__buttons">
+            <button type="button" class="button primary">
+              Checkout
+              <svg>
+                <use xlink:href="#arrowSm"></use>
+              </svg>
+            </button>
+            <button type="button" class="button solid">
+              Make Another Donation
+              <svg>
+                <use xlink:href="#arrowSm"></use>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="top"></div>
+    <!-- header end
+  =========================================== -->
+    <main class="main">
+      <!-- intro start
+    =========================================== -->
+      <section class="intro">
+        <div class="intro__bg">
+          <img src="./images/intro/6.webp" alt="intro" />
+        </div>
+        <div class="auto__container">
+          <div class="intro__inner"></div>
+        </div>
+      </section>
+      <!-- intro end
+    =========================================== -->
+      <!-- thanks start
+    =========================================== -->
+      <section class="thanks">
+        <div class="auto__container">
+          <div class="thanks__inner">
+            <div class="thanks__inner-tag">
+              Your payment has been successfully processed
+            </div>
+            <div class="thanks__inner-title">
+              <h6 class="sup">You’ve Changed Lives</h6>
+              <h2>Thank You For Making a Difference!</h2>
+            </div>
+            <div class="thanks__inner-icon">
+              <img src="./images/donate.svg" alt="donate" />
+            </div>
+            <div class="thanks__inner-text">
+              <p>
+                Donation details have been sent to the email address you
+                provided. Your generosity is already making a difference. <br />
+                Because of your support, we can continue delivering life-saving
+                medicine, vital nutrition, and essential care to families in
+                Gaza and beyond. Every contribution helps us respond quickly in
+                emergencies and sustain long-term healthcare projects for those
+                most in need.
+                <br /><br />
+                We promise to use your donation wisely, with the greatest
+                possible impact on the lives of vulnerable children, patients,
+                and communities.
+                <br /><br />
+                <b> Thank you again, we couldn’t do this without you. </b>
+                <br />
+                <br />
+                With gratitude, <br />
+                John Doe | Chief Executive, PIMA
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- thanks end
+=========================================== -->
+      <!-- footer start
+    =========================================== -->
+      <footer class="footer">
+        <div class="auto__container">
+          <div class="footer__inner">
+            <div class="footer__inner-top">
+              <a href="index.html" class="footer__inner-logo">
+                <img src="./images/logo.svg" alt="logo" />
+              </a>
+              <div class="footer__inner-company">
+                <img src="./images/company.svg" alt="company" />
+              </div>
+            </div>
+            <div class="footer__inner-row">
+              <div class="footer__inner-col">
+                <h5>Quick Links</h5>
+                <a href="index.html"> Home </a>
+                <a href="about.html"> About </a>
+                <a href="projects.html"> Projects </a>
+                <a href="news.html"> News </a>
+                <a href="campaigns.html"> Campaigns </a>
+                <a href="contact.html"> Contacts </a>
+              </div>
+              <div class="footer__inner-col">
+                <h5>Stay Connected</h5>
+                <a href="tel:03330116161"> 03330116161 </a>
+                <a href="mailto:pima@pimapalestine.org">
+                  pima@pimapalestine.org
+                </a>
+                <p>The Co-Op Bank Sort code: 08-92-99</p>
+                <p>PIMA Palestine Acc.No.: 65921496</p>
+                <div class="footer__inner-social">
+                  <a href="#">
+                    <svg>
+                      <use xlink:href="#facebook"></use>
+                    </svg>
+                  </a>
+                  <a href="#">
+                    <svg>
+                      <use xlink:href="#instagram"></use>
+                    </svg>
+                  </a>
+                  <a href="#">
+                    <svg>
+                      <use xlink:href="#youtube"></use>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+              <div class="footer__inner-col">
+                <h5>Subscribe now!</h5>
+                <form class="input">
+                  <input type="email" placeholder="Email" required />
+                </form>
+              </div>
+            </div>
+            <div class="footer__inner-copy">
+              <div class="footer__inner-terms">
+                <a href="terms-conditions.html"> Terms and Conditions </a>
+                <a href="privacy-policy.html"> Privacy Policy </a>
+              </div>
+              <p>2025 PIMA. All rights received. Lorem ipsum dolor sit amet</p>
+            </div>
+          </div>
+        </div>
+      </footer>
+      <!-- footer end
+    =========================================== -->
+      <div class="donate">
+        <div class="auto__container">
+          <form class="donate__inner">
+            <div class="donate__inner-title" id="donateBtn">
+              <h5>Quick Donation ♥︎</h5>
+              <span></span>
+            </div>
+            <div class="donate__inner-row" id="donateContent">
+              <div class="donate__inner-selects">
+                <div class="select">
+                  <select name="type" id="">
+                    <option value="0" hidden>Donation Type</option>
+                    <option value="Lorem ipsum1">Lorem ipsum1</option>
+                    <option value="Lorem ipsum1">Lorem ipsum2</option>
+                    <option value="Lorem ipsum1">Lorem ipsum3</option>
+                  </select>
+                </div>
+                <div class="select">
+                  <select name="project" id="">
+                    <option value="0" hidden>Choose Project</option>
+                    <option value="Lorem ipsum1">Lorem ipsum1</option>
+                    <option value="Lorem ipsum1">Lorem ipsum2</option>
+                    <option value="Lorem ipsum1">Lorem ipsum3</option>
+                  </select>
+                </div>
+                <div class="select">
+                  <select name="amount" id="">
+                    <option value="0" hidden>Donation Amount</option>
+                    <option value="Lorem ipsum1">Lorem ipsum1</option>
+                    <option value="Lorem ipsum1">Lorem ipsum2</option>
+                    <option value="Lorem ipsum1">Lorem ipsum3</option>
+                  </select>
+                </div>
+              </div>
+              <button type="submit" class="button primary">Donate Now</button>
+            </div>
+          </form>
+        </div>
+      </div>
+      <a href="#top" class="arrowTop">
+        <svg>
+          <use xlink:href="#arrowTop"></use>
+        </svg>
+      </a>
+    </main>
+    <!-- Sprites
+    =========================================== -->
+    <svg style="display: none">
+      <symbol id="searchIcon" viewBox="0 0 21 21">
+        <path
+          d="M16.031 14.6168L20.3137 18.8995L18.8995 20.3137L14.6168 16.031C13.0769 17.263 11.124 18 9 18C4.032 18 0 13.968 0 9C0 4.032 4.032 0 9 0C13.968 0 18 4.032 18 9C18 11.124 17.263 13.0769 16.031 14.6168ZM14.0247 13.8748C15.2475 12.6146 16 10.8956 16 9C16 5.1325 12.8675 2 9 2C5.1325 2 2 5.1325 2 9C2 12.8675 5.1325 16 9 16C10.8956 16 12.6146 15.2475 13.8748 14.0247L14.0247 13.8748Z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="arrowTop" viewBox="0 0 22 27">
+        <path
+          d="M21.7549 17.0302L19.5794 19.2057L12.4158 12.0421L12.4156 26.1511L9.33902 26.1511L9.33918 12.0421L2.17548 19.2057L2.02364e-05 17.0302L10.8775 6.15287L21.7549 17.0302ZM0.109547 -9.46148e-07L21.6456 -4.77544e-09L21.6456 3.07659L0.109547 3.07659L0.109547 -9.46148e-07Z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="arrowSm" viewBox="0 0 16 16">
+        <path
+          d="M12.1716 6.77822L6.8076 1.41421L8.2218 0L16 7.77822L8.2218 15.5563L6.8076 14.1421L12.1716 8.77822H0V6.77822H12.1716Z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="deleteIcon" viewBox="0 0 18 18">
+        <path
+          d="M13.0498 3.47994H17.3997V5.21991H15.6597V16.5297C15.6597 17.0102 15.2703 17.3997 14.7898 17.3997H2.60996C2.12948 17.3997 1.73997 17.0102 1.73997 16.5297V5.21991H0V3.47994H4.34993V0.869986C4.34993 0.38951 4.73944 0 5.21991 0H12.1798C12.6603 0 13.0498 0.38951 13.0498 0.869986V3.47994ZM13.9198 5.21991H3.47994V15.6597H13.9198V5.21991ZM6.0899 7.82987H7.82987V13.0498H6.0899V7.82987ZM9.56984 7.82987H11.3098V13.0498H9.56984V7.82987ZM6.0899 1.73997V3.47994H11.3098V1.73997H6.0899Z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="editIcon" viewBox="0 0 16 18">
+        <path
+          d="M2.97031 12.1542L11.7938 3.33068L10.5635 2.10033L1.73997 10.9239V12.1542H2.97031ZM3.69104 13.8942H0V10.2031L9.94829 0.25481C10.2881 -0.0849367 10.8389 -0.0849367 11.1786 0.25481L13.6394 2.7155C13.9791 3.05525 13.9791 3.6061 13.6394 3.94585L3.69104 13.8942ZM0 15.6342H15.6597V17.3741H0V15.6342Z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="arrowRight" viewBox="0 0 20 13">
+        <path
+          d="M0.000139952 7.36387L0 5.36397H16.1719L12.2222 1.41421L13.6364 0L20.0004 6.36397L13.6364 12.728L12.2222 11.3137L16.172 7.36397L0.000139952 7.36387Z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="cartIcon" viewBox="0 0 21 19">
+        <path
+          d="M13.8887 0L17.2252 5.77949L20.7821 5.77968V7.85791L19.5695 7.8577L18.7833 17.2961C18.7384 17.8347 18.2881 18.2489 17.7477 18.2489H3.03433C2.4939 18.2489 2.04369 17.8347 1.99881 17.2961L1.2116 7.8577L0 7.85791V5.77968L3.55581 5.77949L6.89339 0L8.69316 1.0391L5.95614 5.77949H14.8249L12.089 1.0391L13.8887 0ZM17.484 7.8577L3.29708 7.85791L3.99016 16.1707H16.7909L17.484 7.8577ZM11.4302 9.93612V14.0925H9.35196V9.93612H11.4302ZM7.27373 9.93612V14.0925H5.19552V9.93612H7.27373ZM15.5866 9.93612V14.0925H13.5084V9.93612H15.5866Z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="youtube" viewBox="0 0 20 16">
+        <path
+          d="M17.6059 2.99482C17.5297 2.69695 17.3142 2.47221 17.0674 2.40288C16.6289 2.28062 14.5 2 10 2C5.5 2 3.37154 2.28073 2.93127 2.40323C2.68678 2.47123 2.47132 2.69593 2.39412 2.99482C2.28532 3.41923 2 5.19595 2 8C2 10.804 2.28532 12.5808 2.39442 13.0064C2.47028 13.3031 2.68578 13.5278 2.93153 13.5968C3.37154 13.7193 5.5 14 10 14C14.5 14 16.6289 13.7194 17.0687 13.5968C17.3132 13.5288 17.5287 13.3041 17.6059 13.0052C17.7147 12.5808 18 10.8 18 8C18 5.2 17.7147 3.41923 17.6059 2.99482ZM19.5432 2.49818C20 4.28 20 8 20 8C20 8 20 11.72 19.5432 13.5018C19.2887 14.4873 18.546 15.2618 17.6046 15.5236C15.8961 16 10 16 10 16C10 16 4.10739 16 2.39539 15.5236C1.45048 15.2582 0.70781 14.4836 0.45676 13.5018C1.78814e-07 11.72 0 8 0 8C0 8 1.78814e-07 4.28 0.45676 2.49818C0.71129 1.51273 1.45397 0.73818 2.39539 0.47636C4.10739 -1.49012e-07 10 0 10 0C10 0 15.8961 -1.49012e-07 17.6046 0.47636C18.5495 0.74182 19.2922 1.51636 19.5432 2.49818ZM8.00002 11.5V4.5L14 8L8.00002 11.5Z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="instagram" viewBox=" 0 0 20 20">
+        <path
+          d="M10 7C8.34262 7 7 8.3431 7 10C7 11.6573 8.34312 13 10 13C11.6573 13 13 11.6569 13 10C13 8.3427 11.6569 7 10 7ZM10 5C12.7604 5 15 7.2371 15 10C15 12.7605 12.7629 15 10 15C7.23953 15 5 12.7629 5 10C5 7.23953 7.2371 5 10 5ZM16.5 4.74915C16.5 5.43926 15.9392 5.99917 15.25 5.99917C14.5599 5.99917 14 5.4384 14 4.74915C14 4.0599 14.5607 3.5 15.25 3.5C15.9383 3.49913 16.5 4.0599 16.5 4.74915ZM10 2C7.52552 2 7.1222 2.00655 5.97129 2.0578C5.18717 2.09461 4.66155 2.20007 4.17318 2.38967C3.73918 2.55799 3.42611 2.75898 3.09254 3.09255C2.75769 3.4274 2.55706 3.73963 2.38942 4.17383C2.19938 4.66332 2.09395 5.18811 2.0578 5.97115C2.00605 7.0752 2 7.46105 2 10C2 12.4745 2.00655 12.8778 2.05779 14.0286C2.09462 14.8124 2.20022 15.3388 2.38936 15.826C2.55812 16.2606 2.75952 16.5744 3.09148 16.9064C3.42765 17.2421 3.74081 17.4434 4.17089 17.6094C4.66521 17.8005 5.1905 17.9061 5.97114 17.9422C7.0752 17.9939 7.46105 18 10 18C12.4745 18 12.8778 17.9934 14.0286 17.9422C14.8107 17.9055 15.3375 17.7996 15.826 17.6106C16.2594 17.4423 16.5742 17.2402 16.9064 16.9085C17.2426 16.5718 17.4435 16.2594 17.6097 15.8283C17.8003 15.3358 17.9061 14.8098 17.9422 14.0289C17.9939 12.9248 18 12.5389 18 10C18 7.52552 17.9934 7.12221 17.9422 5.97137C17.9054 5.18906 17.7995 4.66149 17.6103 4.17318C17.4424 3.74038 17.2407 3.42635 16.9074 3.09255C16.572 2.75715 16.2606 2.55693 15.8261 2.38942C15.337 2.19954 14.8114 2.09396 14.0288 2.05781C12.9248 2.00605 12.5389 2 10 2ZM10 0C12.7166 0 13.0558 0.00999994 14.1225 0.0599999C15.1866 0.10917 15.9125 0.2775 16.55 0.525C17.2091 0.77917 17.7658 1.1225 18.3216 1.67833C18.8766 2.23417 19.22 2.7925 19.475 3.45C19.7216 4.08667 19.89 4.81333 19.94 5.8775C19.9875 6.94417 20 7.28333 20 10C20 12.7167 19.99 13.0558 19.94 14.1225C19.8908 15.1867 19.7216 15.9125 19.475 16.55C19.2208 17.2092 18.8766 17.7658 18.3216 18.3217C17.7658 18.8767 17.2066 19.22 16.55 19.475C15.9125 19.7217 15.1866 19.89 14.1225 19.94C13.0558 19.9875 12.7166 20 10 20C7.28333 20 6.94416 19.99 5.8775 19.94C4.81333 19.8908 4.08833 19.7217 3.45 19.475C2.79166 19.2208 2.23416 18.8767 1.67833 18.3217C1.1225 17.7658 0.78 17.2067 0.525 16.55C0.2775 15.9125 0.11 15.1867 0.0600002 14.1225C0.0125002 13.0558 0 12.7167 0 10C0 7.28333 0.0100002 6.94417 0.0600002 5.8775C0.10916 4.8125 0.2775 4.0875 0.525 3.45C0.77916 2.79167 1.1225 2.23417 1.67833 1.67833C2.23416 1.1225 2.7925 0.78 3.45 0.525C4.0875 0.2775 4.8125 0.11 5.8775 0.0599999C6.94416 0.0124999 7.28333 0 10 0Z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="facebook" viewBox="0 0 20 20">
+        <path
+          d="M11 17.9381C14.9463 17.446 18 14.0796 18 10C18 5.58172 14.4183 2 10 2C5.58172 2 2 5.58172 2 10C2 14.0796 5.05369 17.446 9.00002 17.9381V12H7V10H9.00002V8.3458C9.00002 7.00855 9.13922 6.52362 9.40072 6.03473C9.66212 5.54584 10.0458 5.16216 10.5347 4.9007C10.9174 4.69604 11.3921 4.57252 12.2217 4.51954C12.5509 4.49851 12.9771 4.52533 13.5 4.6V6.5H13C12.0827 6.5 11.7042 6.54332 11.4779 6.66433C11.3376 6.73939 11.2394 6.83758 11.1643 6.97793C11.0433 7.20418 11 7.42853 11 8.3458V10H13.5L13 12H11V17.9381ZM10 20C4.47715 20 0 15.5228 0 10C0 4.47715 4.47715 0 10 0C15.5228 0 20 4.47715 20 10C20 15.5228 15.5228 20 10 20Z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="phoneIcon" viewBox="0 0 18 18">
+        <path
+          d="M6.36556 7.6821C7.302 9.3288 8.6712 10.698 10.3179 11.6344L11.2024 10.3961C11.4965 9.9845 12.0516 9.8573 12.4956 10.0998C13.9024 10.8683 15.4571 11.3353 17.0789 11.4637C17.599 11.5049 18 11.9389 18 12.4606V16.9234C18 17.4361 17.6122 17.8657 17.1022 17.9181C16.5723 17.9726 16.0377 18 15.5 18C6.93959 18 0 11.0604 0 2.5C0 1.96227 0.0274201 1.42771 0.0818901 0.89776C0.1343 0.38775 0.56394 0 1.07665 0H5.53942C6.0611 0 6.49513 0.40104 6.5363 0.92109C6.66467 2.54288 7.1317 4.09764 7.9002 5.50444C8.1427 5.9484 8.0155 6.50354 7.6039 6.79757L6.36556 7.6821ZM3.84425 7.0252L5.7442 5.66809C5.20547 4.50514 4.83628 3.27183 4.64727 2H2.00907C2.00303 2.16632 2 2.333 2 2.5C2 9.9558 8.0442 16 15.5 16C15.667 16 15.8337 15.997 16 15.9909V13.3527C14.7282 13.1637 13.4949 12.7945 12.3319 12.2558L10.9748 14.1558C10.4258 13.9425 9.8956 13.6915 9.3874 13.4061L9.3293 13.373C7.3697 12.2587 5.74134 10.6303 4.627 8.6707L4.59394 8.6126C4.30849 8.1044 4.05754 7.5742 3.84425 7.0252Z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="mailIcon" viewBox="0 0 20 18">
+        <path
+          d="M1 0H19C19.5523 0 20 0.44772 20 1V17C20 17.5523 19.5523 18 19 18H1C0.44772 18 0 17.5523 0 17V1C0 0.44772 0.44772 0 1 0ZM18 4.23792L10.0718 11.338L2 4.21594V16H18V4.23792ZM2.51146 2L10.0619 8.662L17.501 2H2.51146Z"
+          fill="currentColor"
+        />
+      </symbol>
+    </svg>
+    <!-- js
+    =========================================== -->
+    <script src="./js/jquery.js"></script>
+    <script src="./js/slick.min.js"></script>
+    <script src="./js/main.js"></script>
+    <script src="./js/sliders.js"></script>
+  </body>
+</html>

@@ -1,0 +1,288 @@
+@use "../1-main/mixin.scss" as *;
+@use "../1-main/variables.scss" as *;
+.footer {
+  padding: 107px 0 138px;
+  position: relative;
+  background: $main;
+  color: $white;
+  &__inner {
+    &-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 36px;
+      border-bottom: 1px solid #717171;
+    }
+    &-logo {
+      width: 120px;
+      display: flex;
+      img {
+        width: 100%;
+      }
+    }
+    &-company {
+      width: 444px;
+      display: flex;
+      img {
+        width: 100%;
+      }
+    }
+    &-row {
+      padding: 80px 0;
+      display: flex;
+      justify-content: space-between;
+    }
+    &-col {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      h5 {
+        color: $secondary;
+        font-weight: 700;
+        margin-bottom: 18px;
+      }
+      & > a,
+      p {
+        font-weight: 600;
+        color: $white;
+        margin-bottom: 13px;
+        &:last-child {
+          margin: 0;
+        }
+      }
+      a {
+        &:hover {
+          color: $secondary;
+          opacity: 1;
+        }
+      }
+      .input {
+        width: 444px;
+        input {
+          &:focus {
+            border-color: $secondary;
+          }
+        }
+      }
+    }
+    &-social {
+      padding-top: 30px;
+      display: flex;
+      a {
+        width: 40px;
+        height: 40px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: $primary;
+        background: $white;
+        border-radius: 50%;
+        margin-right: 16px;
+        &:last-child {
+          margin: 0;
+        }
+        &:hover {
+          opacity: 1;
+          background: $primary;
+          color: $white;
+        }
+        svg {
+          width: 50%;
+          height: 50%;
+        }
+      }
+    }
+    &-copy {
+      border-top: 1px solid #717171;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 36px;
+      p {
+        font-weight: 400;
+      }
+    }
+    &-terms {
+      display: flex;
+      align-items: center;
+      a {
+        font-weight: 400;
+        text-decoration: underline;
+        color: #ffffff;
+        margin-right: 28px;
+        &:hover {
+          color: $secondary;
+          opacity: 1;
+        }
+        &:last-child {
+          margin: 0;
+        }
+      }
+    }
+  }
+  a,
+  p {
+    font-size: 19px;
+    line-height: 23px;
+  }
+  .input {
+    input {
+      background: $white;
+    }
+  }
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  .footer {
+    padding: 80px 0 120px;
+    a,
+    p {
+      font-size: 18px;
+    }
+  }
+}
+// 1250px
+@include xlg-xxlg-extra {
+  .footer {
+  }
+}
+// 1180px
+@include xlg-xxlg {
+  .footer {
+    padding: 60px 0 120px;
+    &__inner {
+      &-logo {
+        width: 100px;
+      }
+      &-company {
+        width: 380px;
+      }
+      &-row {
+        padding: 60px 0;
+      }
+      &-col {
+        .input {
+          width: 380px;
+        }
+      }
+    }
+  }
+}
+// 1024px
+@include lg-xlg {
+  .footer {
+    padding: 60px 0 100px;
+    &__inner {
+      &-col {
+        .input {
+          width: 320px;
+        }
+      }
+    }
+  }
+}
+// 930px
+@include md-lg {
+  .footer {
+    padding: 50px 0 90px;
+    &__inner {
+      &-top {
+        padding-bottom: 24px;
+      }
+      &-row {
+        padding: 50px 0;
+        flex-wrap: wrap;
+      }
+      &-col {
+        &:last-child {
+          width: 100%;
+          padding-top: 40px;
+        }
+        .input {
+          width: 100%;
+        }
+      }
+      &-copy {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding-top: 24px;
+      }
+      &-terms {
+        margin-bottom: 16px;
+      }
+    }
+  }
+}
+// 750px
+@include sm-md {
+  .footer {
+    &__inner {
+      &-logo {
+        margin-right: 24px;
+      }
+      &-company {
+        flex: 1;
+        max-width: 340px;
+      }
+    }
+  }
+}
+// 650px
+@include sm-md-extra {
+  .footer {
+  }
+}
+// 540px
+@include xsm-sm {
+  .footer {
+    &__inner {
+      &-top {
+        flex-direction: column;
+        align-items: center;
+      }
+      &-logo {
+        margin: 0 0 24px 0;
+        width: 80px;
+      }
+      &-company {
+        width: 90%;
+      }
+      &-row {
+        flex-direction: column;
+        padding: 40px 0;
+      }
+      &-col {
+        width: 100%;
+        margin-bottom: 36px;
+        align-items: center;
+        text-align: center;
+        &:last-child {
+          padding: 0;
+          margin: 0;
+        }
+        h5 {
+          margin-bottom: 16px;
+        }
+      }
+      &-social {
+        padding-top: 20px;
+      }
+      &-terms {
+        a {
+          margin-right: 20px;
+        }
+      }
+    }
+    a,
+    p {
+      font-size: 16px;
+      line-height: 20px;
+    }
+  }
+}
+// 440px
+@include xxsm-xsm {
+  .footer {
+  }
+}

@@ -1,0 +1,31 @@
+@use "./stylesheet.scss" as *;
+
+// 1-main components
+@use "./components/1-main/variables.scss" as *;
+@use "./components/1-main/mixin.scss" as *;
+@use "./components/1-main/nulifier.scss" as *;
+// 2-layout components
+@use "./components/2-layout/components.scss" as *;
+@use "./components/2-layout/header.scss" as *;
+@use "./components/2-layout/nav.scss" as *;
+@use "./components/2-layout/footer.scss" as *;
+@use "./components/2-layout/basket.scss" as *;
+@use "./components/2-layout/donate.scss" as *;
+@use "./components/2-layout/appeals.scss" as *;
+@use "./components/2-layout/info.scss" as *;
+@use "./components/2-layout/intro.scss" as *;
+@use "./components/2-layout/faq.scss" as *;
+
+// 3-pages components
+@use "./components/3-pages/index.scss" as *;
+@use "./components/3-pages/about.scss" as *;
+@use "./components/3-pages/projects.scss" as *;
+@use "./components/3-pages/detail.scss" as *;
+@use "./components/3-pages/contact.scss" as *;
+@use "./components/3-pages/thanks.scss" as *;
+@use "./components/3-pages/terms.scss" as *;
+@use "./components/3-pages/donation.scss" as *;
+
+// slick
+@use "./components/2-layout/slick-theme.scss" as *;
+@use "./components/2-layout/slick.scss" as *;

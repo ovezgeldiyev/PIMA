@@ -1,0 +1,138 @@
+@use "../1-main/mixin.scss" as *;
+@use "../1-main/variables.scss" as *;
+.contact {
+  padding: 126px 0;
+  &.sm {
+    padding: 0 0 85px;
+  }
+  &__inner {
+    background: rgba(33, 39, 41, 0.04);
+    border-radius: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 42px 42px 42px 54px;
+  }
+  &Content {
+    width: calc(50% - 20px);
+    max-width: 608px;
+    &__row {
+      display: flex;
+      flex-wrap: wrap;
+      margin: 0 -8px 30px;
+    }
+    h3 {
+      margin-bottom: 30px;
+    }
+    .input {
+      width: calc(50% - 16px);
+      margin: 6px 8px;
+      &.big {
+        width: calc(100% - 16px);
+      }
+    }
+  }
+  &Image {
+    width: calc(50% - 20px);
+    max-width: 612px;
+    border-radius: 24px;
+    overflow: hidden;
+    &__inner {
+      width: 100%;
+      padding-bottom: 80%;
+      position: relative;
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        @include fullImage;
+      }
+    }
+  }
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  .contact {
+    padding: 100px 0;
+    &__inner {
+      padding: 40px;
+    }
+  }
+}
+// 1180px
+@include xlg-xxlg {
+  .contact {
+    padding: 80px 0;
+    &.sm {
+      padding-bottom: 60px;
+    }
+    &__inner {
+      padding: 30px;
+      border-radius: 20px;
+    }
+    &Content {
+      width: calc(50% - 15px);
+      &__row {
+        margin-bottom: 20px;
+      }
+      h3 {
+        margin-bottom: 20px;
+      }
+    }
+    &Image {
+      width: calc(50% - 15px);
+    }
+  }
+}
+// 930px
+@include md-lg {
+  .contact {
+    padding: 60px 0;
+    &.sm {
+      padding-bottom: 50px;
+    }
+    &__inner {
+      flex-direction: column;
+    }
+    &Content {
+      width: 100%;
+      max-width: unset;
+    }
+    &Image {
+      width: 100%;
+      max-width: unset;
+      order: -1;
+      margin-bottom: 30px;
+    }
+  }
+}
+// 540px
+@include xsm-sm {
+  .contact {
+    padding: 50px 0;
+    &.sm {
+      padding-bottom: 40px;
+    }
+    &__inner {
+      padding: 24px 20px;
+      border-radius: 16px;
+    }
+    &Content {
+      &__row {
+        flex-direction: column;
+        margin: 0 0 24px 0;
+      }
+      .input {
+        width: 100% !important;
+        margin: 0 0 10px 0;
+        &:last-child {
+          margin: 0;
+        }
+      }
+    }
+    &Image {
+      margin-bottom: 24px;
+      border-radius: 16px;
+    }
+  }
+}

@@ -1,0 +1,403 @@
+@use "../1-main/mixin.scss" as *;
+@use "../1-main/variables.scss" as *;
+.donation {
+  padding: 102px 0 148px;
+  &__inner {
+    &-title {
+      text-align: center;
+      margin-bottom: 55px;
+      h6 {
+        &.sup {
+          color: $secondary;
+        }
+      }
+    }
+  }
+  &Main {
+    max-width: 1110px;
+    margin: 0 auto;
+    background: #ffffff;
+    border: 2px solid rgba(222, 222, 222, 0.59);
+    box-shadow: 0px 0px 29.1734px rgba(0, 0, 0, 0.05);
+    border-radius: 15px;
+    padding: 52px 30px 48px;
+    &__tabs {
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+      button {
+        width: 33.3%;
+        font-family: $mainFont;
+        font-weight: 700;
+        font-size: 20px;
+        line-height: 24px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        color: #979797;
+        background: transparent;
+        cursor: pointer;
+        transition: 0.3s ease;
+        position: relative;
+        padding: 0 16px 16px 16px;
+        &.active {
+          color: $primary;
+          &::before {
+            opacity: 1;
+          }
+        }
+        &::before {
+          position: absolute;
+          bottom: 0;
+          left: 0;
+          width: 100%;
+          height: 3px;
+          background: $primary;
+          content: "";
+          opacity: 0;
+          transition: 0.3s ease;
+        }
+      }
+    }
+  }
+  &Step {
+    padding-top: 40px;
+    display: none;
+    flex-direction: column;
+    min-height: 600px;
+    &.active {
+      display: flex;
+      animation: fadeIn 0.3s;
+    }
+    &__title {
+      margin-bottom: 38px;
+      h6 {
+        font-weight: 700;
+      }
+    }
+    &__col {
+      display: flex;
+      flex-direction: column;
+      margin-bottom: 24px;
+      .input {
+        &__outer {
+          margin-bottom: 24px;
+          &:last-child {
+            margin: 0;
+          }
+        }
+        p {
+          position: absolute;
+          top: 50%;
+          left: 20px;
+          transform: translateY(-50%);
+          font-weight: 510;
+          font-size: 16px;
+          line-height: 19px;
+          color: $main;
+          pointer-events: none;
+        }
+        input {
+          text-align: end;
+          font-weight: 700;
+          font-size: 16px;
+          line-height: 19px;
+          padding: 12px 20px;
+        }
+      }
+    }
+    &__row {
+      display: flex;
+      flex-wrap: wrap;
+      margin: 0 -10px 30px;
+      .input {
+        &__outer {
+          width: calc(33.3% - 20px);
+          margin: 12px 10px;
+          &.big {
+            width: calc(50% - 20px);
+          }
+        }
+        input,
+        textarea,
+        select {
+          font-weight: 500;
+          font-size: 16px;
+          line-height: 19px;
+          color: #212729;
+          padding: 12px 16px;
+        }
+      }
+    }
+    &__support {
+      margin-bottom: 48px;
+      h6 {
+        margin-bottom: 10px;
+        font-weight: 700;
+      }
+    }
+    &__payment {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 86px;
+      button {
+        width: calc(50% - 10px);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: $mainFont;
+        font-weight: 400;
+        font-size: 20px;
+        line-height: 24px;
+        display: flex;
+        align-items: center;
+        color: #000000;
+        position: relative;
+        background: rgba(0, 0, 0, 0.04);
+        border-radius: 9px;
+        padding: 17px;
+        border: 1px solid transparent;
+        cursor: pointer;
+        transition: 0.3s ease;
+        &.active {
+          border-color: $primary;
+          background: $white;
+        }
+        span {
+          position: absolute;
+          top: 50%;
+          left: 24px;
+          transform: translateY(-50%);
+          height: 23px;
+          display: flex;
+          img {
+            height: 100%;
+          }
+        }
+      }
+    }
+    &__total {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 20px 0;
+      border-top: 3px solid rgba(0, 0, 0, 0.04);
+      margin-bottom: 40px;
+      h6 {
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 21px;
+        color: #000000;
+      }
+    }
+    &__foot {
+      margin: auto 0 0 0;
+      display: flex;
+      justify-content: space-between;
+    }
+    &__buttons {
+      display: flex;
+      .button {
+        margin-right: 16px;
+        &:last-child {
+          margin: 0;
+        }
+      }
+    }
+  }
+  h6 {
+    font-size: 18px;
+    line-height: 21px;
+    color: #000000;
+  }
+}
+.paymentForm {
+  display: none;
+  margin-bottom: 30px;
+  &.active {
+    display: block;
+    animation: fadeIn 0.3s;
+  }
+  p {
+    color: $main;
+  }
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  .donation {
+    padding: 100px 0 110px;
+  }
+}
+// 1180px
+@include xlg-xxlg {
+  .donation {
+    padding: 80px 0;
+    &Main {
+      padding: 40px 30px;
+    }
+  }
+}
+// 930px
+@include md-lg {
+  .donation {
+    padding: 60px 0;
+    &__inner {
+      &-title {
+        margin-bottom: 40px;
+      }
+    }
+    &Step {
+      padding-top: 30px;
+      min-height: unset;
+      &__support {
+        margin-bottom: 30px;
+      }
+      &__payment {
+        margin-bottom: 50px;
+        button {
+          font-size: 16px;
+          line-height: 20px;
+          padding: 14px;
+          span {
+            height: 18px;
+            left: 16px;
+          }
+        }
+      }
+    }
+    &Main {
+      &__tabs {
+        button {
+          font-size: 18px;
+        }
+      }
+    }
+  }
+}
+// 750px
+@include sm-md {
+  .donation {
+    &Main {
+      padding: 24px 20px;
+      border-radius: 10px;
+      &__tabs {
+        overflow: hidden;
+        overflow-x: auto;
+        &::-webkit-scrollbar {
+          display: none;
+        }
+        button {
+          white-space: nowrap;
+          font-size: 15px;
+          padding: 0 14px 10px 14px;
+          width: unset;
+          &::before {
+            height: 2px;
+          }
+        }
+      }
+    }
+    &Step {
+      &__row {
+        flex-direction: column;
+        margin: 0 0 24px 0;
+        .input {
+          &__outer {
+            width: 100%;
+            margin: 0 0 14px 0;
+            &:last-child {
+              margin: 0;
+            }
+            &.big {
+              width: 100%;
+            }
+          }
+        }
+      }
+      &__payment {
+        flex-direction: column;
+        margin-bottom: 30px;
+        button {
+          width: 100%;
+          margin-bottom: 16px;
+          &:last-child {
+            margin: 0;
+          }
+        }
+      }
+    }
+  }
+}
+// 540px
+@include xsm-sm {
+  .donation {
+    padding: 40px 0;
+    &__inner {
+      &-title {
+        margin-bottom: 30px;
+      }
+    }
+    &Step {
+      &__title {
+        margin-bottom: 24px;
+      }
+      &__col {
+        .input {
+          &__outer {
+            margin-bottom: 16px;
+          }
+          input {
+            padding: 10px 16px;
+          }
+          p {
+            font-size: 14px;
+            left: 16px;
+          }
+        }
+      }
+      &__row {
+        .input {
+          input,
+          select {
+            padding: 10px 16px;
+          }
+        }
+      }
+      &__total {
+        margin-bottom: 30px;
+        padding: 12px 10px 0;
+      }
+      &__support {
+        margin-bottom: 22px;
+      }
+      &__foot {
+        flex-direction: column;
+        .button {
+          font-size: 15px;
+          padding: 9px 20px;
+        }
+      }
+      &__back {
+        width: 100%;
+        margin-bottom: 16px;
+        .button {
+          width: 100%;
+        }
+      }
+      &__buttons {
+        justify-content: space-between;
+        .button {
+          width: calc(50% - 6px);
+          margin: 0;
+        }
+      }
+    }
+    h6 {
+      font-size: 16px;
+    }
+  }
+  .paymentForm {
+    margin-bottom: 20px;
+  }
+}

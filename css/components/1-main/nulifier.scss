@@ -1,0 +1,90 @@
+@use "../1-main/mixin.scss" as *;
+@use "../1-main/variables.scss" as *;
+html,
+body {
+  scroll-behavior: smooth;
+}
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  border: none;
+  outline: none;
+  box-sizing: border-box;
+}
+button {
+  outline: none;
+}
+button:focus {
+  outline: none;
+}
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+/* width */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: #fff;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: rgba($color: #000, $alpha: 0.2);
+  border-radius: 10px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: rgba($color: #000, $alpha: 0.3);
+}
+/*** 
+====================================================================
+Global Settings
+====================================================================
+   ***/
+body {
+  font-family: $mainFont;
+  color: $textColor;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 24px;
+  background: $white;
+  &.active {
+    overflow: hidden;
+  }
+}
+a {
+  text-decoration: none;
+  opacity: 1;
+  color: $textColor;
+  transition: 0.3s ease;
+  cursor: pointer;
+  &:hover {
+    opacity: 0.88;
+  }
+}
+ul {
+  li {
+    list-style: none;
+  }
+}
+.auto__container {
+  position: relative;
+  max-width: 1480px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+input[type="search"]::-webkit-search-decoration,
+input[type="search"]::-webkit-search-cancel-button,
+input[type="search"]::-webkit-search-results-button,
+input[type="search"]::-webkit-search-results-decoration {
+  -webkit-appearance: none;
+}
